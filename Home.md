@@ -12,7 +12,7 @@
 
 ***
 ## Artifacts
-* Application life cycle / Request life cycle;
+* Application life cycle (configuration) / Request life cycle;
 * HTTP request, response, context; OWIN context;
 
 ***
