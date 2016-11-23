@@ -8,3 +8,9 @@
 
 ***
 ## Definitions
+
+
+***
+## Artifacts
+* Application life cycle / Request life cycle;
+* HTTP request, response, context;
