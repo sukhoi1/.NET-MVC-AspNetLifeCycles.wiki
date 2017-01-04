@@ -1,3 +1,5 @@
+https://github.com/sukhoi1/.NET-MVC/wiki/1.-ASP.NET-platform:-Life-Cycles,-Modules,-Handlers
+
 ## Сontents
 * ASP.NET Application Life Cycle;
        * Understanding the Application Life Cycle;
